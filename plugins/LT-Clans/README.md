@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/status-pr%C3%A9--lan%C3%A7amento-orange)
 ![Edição](https://img.shields.io/badge/edi%C3%A7%C3%A3o-Free-22c55e)
 
-**[⬇ Baixar JAR(https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LT-Clans/0.8.1-alpha/LTClans-Free-0.8.1-alpha.jar)** · **[SHA-256](0.8.1-alpha/SHA256SUMS.txt)** · **[Histórico](CHANGELOG.md)** · **[Reportar problema](../../issues/new/choose)**
+**[⬇ Baixar JAR](https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LT-Clans/0.8.1-alpha/LTClans-Free-0.8.1-alpha.jar)** · **[SHA-256](0.8.1-alpha/SHA256SUMS.txt)** · **[Histórico](CHANGELOG.md)** · **[Reportar problema](../../issues/new/choose)**
 
 </div>
 
