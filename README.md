@@ -11,6 +11,7 @@
 | Plugin | Versão | Edição | Downloads |
 | --- | --- | --- | --- |
 | **LT Clans** | `0.8.1-alpha` | Free | [⬇ JAR](https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LT-Clans/0.8.1-alpha/LTClans-Free-0.8.1-alpha.jar) · [Documentação](plugins/LT-Clans/README.md) |
+| **LT Crates** | `0.3.0-alpha` | Free | [⬇ JAR](https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LTCrates/0.3.0-alpha/LTCrates-0.3.0-alpha.jar) · [Documentação](plugins/LTCrates/README.md) |
 | **LT Economy** | `0.4.2-SNAPSHOT` | Free | [⬇ JAR](https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LT-Economy/0.4.2-SNAPSHOT/LTEconomy-0.4.2-SNAPSHOT.jar) · [Documentação](plugins/LT-Economy/README.md) |
 | **LT Tab** | `0.4.1-alpha` | Free | [⬇ JAR](https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LT-Tab/0.4.1-alpha/LTTab-Free-0.4.1-alpha.jar) · [Documentação](plugins/LT-Tab/README.md) |
 | **LT WorldStudio** | `1.4.3-alpha` | Standard | [⬇ JAR](https://github.com/leozituDev/LT-PLUGIN-RELEASES/raw/refs/heads/main/plugins/LT-WorldStudio/1.4.3-alpha/LTWorldStudio-Standard-1.4.3-alpha.jar) · [Documentação](plugins/LT-WorldStudio/README.md) |
