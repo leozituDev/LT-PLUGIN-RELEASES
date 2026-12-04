@@ -1,5 +1,17 @@
 # Histórico — LT Clans Free
 
+## 0.9.0-alpha — 03/12/2026
+
+- Novo painel **Atividades do clã** com histórico paginado e missões diárias/semanais.
+- Histórico de criação, entrada/aceite, saída, expulsão, transferência de liderança e mudanças dos cargos básicos.
+- Administradores com `ltclans.admin` podem consultar o histórico de outro clã por nome/tag.
+- Missões compartilhadas para membros únicos ativos, membros aceitos e mensagens de clã; o líder resgata uma vez por ciclo.
+- Definições e comandos de recompensa opcionais em `missoes.yml`; somente `%clan%`, `%tag%` e `%lider%` são permitidos. Os exemplos não executam recompensas por padrão.
+- Estado salvo separadamente em `historico.yml` e `missoes-progresso.yml`; os arquivos antigos mantêm seus formatos.
+- Build e suítes automatizadas passaram; a revisão independente não encontrou bugs relevantes. Homologação manual da GUI, permissões e persistência em Paper ainda pendente.
+- JAR Free com versão `0.9.0-alpha`, API `26.3`, conferido no descritor.
+- SHA-256 disponível em [`0.9.0-alpha/SHA256SUMS.txt`](0.9.0-alpha/SHA256SUMS.txt).
+
 ## 0.8.1-alpha — 03/12/2026
 
 - JAR Free com versão `0.8.1-alpha`, conferida no descritor do arquivo.
