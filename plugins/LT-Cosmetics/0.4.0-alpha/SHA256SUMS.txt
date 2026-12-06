@@ -1,0 +1,2 @@
+1137598d1277fb4c16c4bd9394208a02441e382a5df5a21fcb3169cec54cb816  LTCosmetics-0.4.0-alpha.jar
+6ab1191c6166df6a7aefa233bb2a586b2c600075b95219f172bcbba9df7a74c2  LTCosmetics-ResourcePack-26.3-0.4.0-alpha.zip

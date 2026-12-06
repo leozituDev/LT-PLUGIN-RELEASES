@@ -1,4 +1,28 @@
-# LT Cosmetics — Resource Pack
+# LT Cosmetics — Downloads
+
+Downloads oficiais do LTCosmetics e dos resource packs para Minecraft Java.
+
+## Versão atual — 0.4.0-alpha
+
+O resource pack adiciona os 18 modelos estáticos do catálogo: nove acessórios de cabeça e nove itens decorativos. O plugin oferece o pacote opcionalmente; jogadores que não aceitarem continuam vendo os modelos padrão.
+
+- [Baixar LTCosmetics 0.4.0-alpha (JAR)](https://raw.githubusercontent.com/leozituDev/LT-PLUGIN-RELEASES/main/plugins/LT-Cosmetics/0.4.0-alpha/LTCosmetics-0.4.0-alpha.jar)
+- [Baixar resource pack 26.3 (ZIP)](https://raw.githubusercontent.com/leozituDev/LT-PLUGIN-RELEASES/main/plugins/LT-Cosmetics/0.4.0-alpha/LTCosmetics-ResourcePack-26.3-0.4.0-alpha.zip)
+- SHA-1 do resource pack: `b57e2b1f5cac3ec84c95878d2f601406e7ec4461`.
+- SHA-256 do resource pack: `6ab1191c6166df6a7aefa233bb2a586b2c600075b95219f172bcbba9df7a74c2`.
+- SHA-256 do JAR: `1137598d1277fb4c16c4bd9394208a02441e382a5df5a21fcb3169cec54cb816`.
+
+Para servir o pacote pelo Paper, configure as propriedades abaixo e reinicie o servidor:
+
+```properties
+resource-pack=https://raw.githubusercontent.com/leozituDev/LT-PLUGIN-RELEASES/main/plugins/LT-Cosmetics/0.4.0-alpha/LTCosmetics-ResourcePack-26.3-0.4.0-alpha.zip
+resource-pack-sha1=b57e2b1f5cac3ec84c95878d2f601406e7ec4461
+require-resource-pack=false
+```
+
+O convite é opcional. Jogadores que recusarem o pacote não verão os modelos personalizados.
+
+## Histórico — versão 0.3.3-alpha
 
 Resource pack Java para os modelos 3D das espadas Angelical e Demoníaca do LTCosmetics 0.3.3-alpha.
 
